@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Book A Service — Orion Fx Automotive</title>
+<title>Book A Service — Apex AutoCare</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@400;500;600;700&family=Oswald:wght@400;500;600&family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -15,8 +15,8 @@
 <link rel="apple-touch-icon" href="../assets/icons/icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Orion Fx">
-<script>window.ORION_SW_PATH = "../sw.js";</script>
+<meta name="apple-mobile-web-app-title" content="Apex AutoCare">
+<script>window.APEX_SW_PATH = "../sw.js";</script>
 <script src="../assets/pwa.js" defer></script>
 <style>
 
@@ -886,10 +886,10 @@ document.querySelectorAll('.region-option[data-lang]').forEach(btn => {
 
 <header>
   <a class="logo" href="../index.html" style="display:flex;align-items:center;gap:12px;">
-    <div class="logo-badge">OF</div>
+    <div class="logo-badge">AA</div>
     <div>
-      <div class="logo-text">ORION<span>FX</span></div>
-      <div class="logo-sub" data-en="AUTOMOTIVE" data-ar="أوتوموتيف">AUTOMOTIVE</div>
+      <div class="logo-text">APEX<span> AUTOCARE</span></div>
+      <div class="logo-sub" data-en="EXPERT CARE &middot; ZERO SURPRISES" data-ar="عناية احترافية &middot; بلا مفاجآت">EXPERT CARE &middot; ZERO SURPRISES</div>
     </div>
   </a>
   <nav>
@@ -992,7 +992,7 @@ document.querySelectorAll('.region-option[data-lang]').forEach(btn => {
           <div class="account-menu-item disabled">&#129534; <span data-en="Invoices" data-ar="الفواتير">Invoices</span><span class="soon-tag" data-en="Coming Soon" data-ar="قريبًا">Coming Soon</span></div>
           <a class="account-menu-item" href="vehicle-history.html">&#128276; <span data-en="Maintenance Reminders" data-ar="تذكيرات الصيانة">Maintenance Reminders</span></a>
         </div>
-        <button type="button" class="login-submit" id="logoutBtn" onclick="orionLogout()" data-en="Log Out" data-ar="تسجيل الخروج">Log Out</button>
+        <button type="button" class="login-submit" id="logoutBtn" onclick="apexLogout()" data-en="Log Out" data-ar="تسجيل الخروج">Log Out</button>
         <div class="account-menu-note" data-en="Demo account menu. Estimates and Invoices aren't built yet — everything here is clearly marked so nothing pretends to be real before it is." data-ar="قائمة حساب تجريبية. لم يتم بناء التقديرات والفواتير بعد — كل شيء هنا موضّح بوضوح حتى لا يبدو أي شيء حقيقيًا قبل أن يكون كذلك.">Demo account menu. Estimates and Invoices aren't built yet — everything here is clearly marked so nothing pretends to be real before it is.</div>
       </div>
     </div>
@@ -1187,7 +1187,7 @@ document.querySelectorAll('.region-option[data-lang]').forEach(btn => {
     <p><span data-en="Thanks," data-ar="شكرًا لك،">Thanks,</span> <span id="confName">—</span>. <span data-en="Your service slot has been allotted." data-ar="تم تخصيص موعد الخدمة الخاص بك.">Your service slot has been allotted.</span></p>
     <div class="confirm-detail" id="confDetail"></div>
     <div class="confirm-note">
-      <span data-en="A confirmation message has been sent to the customer, and the Orion Fx workshop team has been notified of this new booking." data-ar="تم إرسال رسالة تأكيد إلى العميل، وتم إخطار فريق ورشة أوريون إف إكس بهذا الحجز الجديد.">A confirmation message has been sent to the customer, and the Orion Fx workshop team has been notified of this new booking.</span><br><br>
+      <span data-en="A confirmation message has been sent to the customer, and the Apex AutoCare workshop team has been notified of this new booking." data-ar="تم إرسال رسالة تأكيد إلى العميل، وتم إخطار فريق ورشة أبيكس أوتوكير بهذا الحجز الجديد.">A confirmation message has been sent to the customer, and the Apex AutoCare workshop team has been notified of this new booking.</span><br><br>
       <em data-en="Note for site owner: this page is a front-end template. To actually deliver SMS/email confirmations to the customer and alert the workshop owner, connect this form's submit handler to a backend (e.g. a booking API, EmailJS, or a webhook to your CRM/WhatsApp Business system)." data-ar="ملاحظة لصاحب الموقع: هذه الصفحة نموذج أولي (واجهة أمامية فقط). لإرسال تأكيدات SMS/بريد إلكتروني فعلية للعميل وتنبيه صاحب الورشة، يجب ربط معالج إرسال هذا النموذج بخادم خلفي (مثل واجهة حجز برمجية، أو EmailJS، أو webhook يربط بنظام CRM أو واتساب بزنس).">Note for site owner: this page is a front-end template. To actually deliver SMS/email confirmations to the customer and alert the workshop owner, connect this form's submit handler to a backend (e.g. a booking API, EmailJS, or a webhook to your CRM/WhatsApp Business system).</em>
     </div>
     <button class="confirm-close" id="confirmClose" data-en="Done" data-ar="تم">Done</button>
@@ -1196,7 +1196,7 @@ document.querySelectorAll('.region-option[data-lang]').forEach(btn => {
 
 <footer id="contact">
   <div class="bottom-bar">
-    <div data-en="© 2026 Orion Fx Automotive. All rights reserved, Sharjah, UAE." data-ar="© 2026 أوريون إف إكس أوتوموتيف. جميع الحقوق محفوظة، الشارقة، الإمارات.">© 2026 Orion Fx Automotive. All rights reserved, Sharjah, UAE.</div>
+    <div data-en="&copy; 2026 Apex AutoCare. All Rights Reserved. &middot; Designed &amp; Developed by Orion Fx." data-ar="&copy; 2026 أبيكس أوتوكير. جميع الحقوق محفوظة. &middot; تصميم وتطوير أوريون إف إكس.">&copy; 2026 Apex AutoCare. All Rights Reserved. &middot; Designed &amp; Developed by Orion Fx.</div>
     <div class="footer-links">
       <a href="./policy.html" data-en="Privacy Policy" data-ar="سياسة الخصوصية">Privacy Policy</a>
       <a href="./terms.html" data-en="Terms of Service" data-ar="شروط الخدمة">Terms of Service</a>
@@ -1605,10 +1605,10 @@ function togglePasswordVisibility(){
 }
 
 /* ============ MY GARAGE — LOGGED-IN STATE (demo only) ============ */
-let orionLoggedIn = false;
+let apexLoggedIn = false;
 
-function orionSetLoggedIn(name){
-  orionLoggedIn = true;
+function apexSetLoggedIn(name){
+  apexLoggedIn = true;
   const displayName = (name || 'Ahmed').split(' ')[0];
   const icon = document.getElementById('loginBtnIcon');
   const label = document.getElementById('loginBtnLabel');
@@ -1626,8 +1626,8 @@ function orionSetLoggedIn(name){
   if (nameEl) nameEl.textContent = displayName;
 }
 
-function orionLogout(){
-  orionLoggedIn = false;
+function apexLogout(){
+  apexLoggedIn = false;
   const icon = document.getElementById('loginBtnIcon');
   const label = document.getElementById('loginBtnLabel');
   if (icon) icon.style.display = '';
@@ -1653,7 +1653,7 @@ if (loginFormEl){
       ? 'هذا نموذج دخول تجريبي. قم بربطه بخادم المصادقة الخاص بك لتفعيل تسجيل الدخول الفعلي. سنسجّل دخولك بشكل تجريبي الآن.'
       : "This is a demo login form. Connect it to your authentication backend to enable real sign-in. We'll sign you in as a demo for now.";
     alert(msg);
-    orionSetLoggedIn(userId || 'Ahmed');
+    apexSetLoggedIn(userId || 'Ahmed');
   });
 }
 
@@ -1678,7 +1678,7 @@ function handleGoogleCredentialResponse(response){
     const payload = JSON.parse(decodeURIComponent(escape(atob(response.credential.split('.')[1].replace(/-/g,'+').replace(/_/g,'/')))));
     const msg = (typeof currentLang !== 'undefined' && currentLang === 'ar') ? 'مرحبًا، ' : 'Welcome, ';
     alert(msg + (payload.name || payload.email) + '!');
-    orionSetLoggedIn(payload.name || payload.email);
+    apexSetLoggedIn(payload.name || payload.email);
   }catch(err){
     console.error('Google login error:', err);
   }
@@ -1717,7 +1717,7 @@ if (facebookBtn){
         FB.api('/me', { fields: 'name,email' }, (userInfo) => {
           const msg = (typeof currentLang !== 'undefined' && currentLang === 'ar') ? 'مرحبًا، ' : 'Welcome, ';
           alert(msg + userInfo.name + '!');
-          orionSetLoggedIn(userInfo.name);
+          apexSetLoggedIn(userInfo.name);
         });
       }
     }, { scope: 'public_profile,email' });
